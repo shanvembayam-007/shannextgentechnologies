@@ -680,7 +680,7 @@
         width: max-content;
         gap: 3rem;
         padding-right: 3rem;
-        animation: marquee 38s linear infinite;
+        animation: marquee 70s linear infinite;
         will-change: transform;
       }
       .marquee:hover .marquee-track {
@@ -693,14 +693,25 @@
         display: inline-flex;
         align-items: center;
         gap: 10px;
-        font-size: 13px;
-        color: #71717a;
+        font-size: 14px;
+        font-weight: 500;
+        color: #d4d4d8;
         white-space: nowrap;
-        transition: color 0.3s ease, transform 0.3s ease;
+        padding: 8px 16px;
+        border-radius: 9999px;
+        background: rgba(24, 24, 27, 0.7);
+        border: 1px solid rgba(63, 63, 70, 0.6);
+        transition: color 0.3s ease, transform 0.3s ease, border-color 0.3s ease,
+          background 0.3s ease;
       }
       .tech-pill:hover {
-        color: #93c5fd;
+        color: #ffffff;
         transform: translateY(-2px);
+        border-color: rgba(139, 92, 246, 0.5);
+        background: rgba(139, 92, 246, 0.1);
+      }
+      .tech-pill .iconify {
+        font-size: 22px;
       }
       .spotlight {
         background-image: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), rgba(139, 92, 246, 0.13), transparent 62%);
@@ -1189,11 +1200,19 @@
 
     <!-- ═══════════════════ TECH STACK ═══════════════════ -->
     <section class="py-10 border-y border-zinc-800/30 bg-zinc-950/40 relative overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6 mb-6">
+      <div class="max-w-7xl mx-auto px-6 mb-8 text-center">
         <p
-          class="text-center text-[11px] uppercase tracking-[0.3em] text-zinc-600"
+          class="inline-flex items-center justify-center gap-4 text-xs sm:text-sm md:text-base font-semibold uppercase tracking-[0.16em] md:tracking-[0.22em] text-zinc-200"
         >
-          Technologies we build with
+          <span
+            class="hidden md:block h-px w-12 bg-gradient-to-r from-transparent to-violet-400"
+          ></span>
+          <span class="whitespace-nowrap"
+            >Technologies we <span class="gradient-text">build with</span></span
+          >
+          <span
+            class="hidden md:block h-px w-12 bg-gradient-to-l from-transparent to-cyan-400"
+          ></span>
         </p>
       </div>
       <div class="marquee">
@@ -1227,6 +1246,45 @@
           >
           <span class="tech-pill"
             ><span class="iconify text-violet-400" data-icon="logos:python" data-width="20"></span>Python</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:typescript-icon" data-width="20"></span>TypeScript</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:vue" data-width="20"></span>Vue.js</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:angular-icon" data-width="20"></span>Angular</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:php" data-width="22"></span>PHP</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:mysql-icon" data-width="20"></span>MySQL</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:redis" data-width="20"></span>Redis</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:firebase" data-width="20"></span>Firebase</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:graphql" data-width="20"></span>GraphQL</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:kubernetes" data-width="20"></span>Kubernetes</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:swift" data-width="20"></span>Swift</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:kotlin-icon" data-width="20"></span>Kotlin</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:figma" data-width="20"></span>Figma</span
+          >
+          <span class="tech-pill"
+            ><span class="iconify text-violet-400" data-icon="logos:tailwindcss-icon" data-width="20"></span>Tailwind CSS</span
           >
         </div>
       </div>
